@@ -20,10 +20,10 @@ jobs:
           path: sing-box-for-android
 
       # Core comes from the 4inluv/sing-box fork's testing branch:
-      # upstream SagerNet testing pinned at 36e3f16f (2026-12-12,
-      # last pre-sing-ffi core with cmd/internal/build_libbox,
-      # matching this app version) + the custom lantls outbound
-      # under protocol/lantls.
+      # upstream SagerNet testing pinned at f9a807af (2026-12-13,
+      # last pre-sing-ffi core with cmd/internal/build_libbox and
+      # the libbox auto-redirect APIs this app version uses) + the
+      # custom lantls outbound under protocol/lantls.
       - name: Checkout sing-box core
         uses: actions/checkout@v4
         with:
