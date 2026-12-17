@@ -63,6 +63,12 @@ jobs:
 
       - name: Build libbox.aar
         working-directory: sing-box
+        env:
+          # Limit compile parallelism: the full-tag libbox build
+          # (tailscale included) can OOM the runner's compiler
+          # during the armeabi-v7a pass at default parallelism.
+          GOFLAGS: -p=2
+          GOMAXPROCS: "2"
         run: |
           set -o pipefail
           go run ./cmd/internal/build_libbox -target android 2>&1 | tee ../libbox-build.log
