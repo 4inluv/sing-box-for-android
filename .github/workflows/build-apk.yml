@@ -17,13 +17,16 @@ jobs:
         with:
           path: sing-box-for-android
 
-      # CONTROL RUN (temporary): upstream core without lantls, to
-      # isolate the assemble-APK failure seen in runs #25-#28.
+      # Core comes from the 4inluv/sing-box fork's testing branch:
+      # upstream SagerNet testing pinned at 36e3f16f (2026-12-12,
+      # last pre-sing-ffi core with cmd/internal/build_libbox,
+      # matching this app version) + the custom lantls outbound
+      # under protocol/lantls.
       - name: Checkout sing-box core
         uses: actions/checkout@v4
         with:
-          repository: SagerNet/sing-box
-          ref: 36e3f16fb60d9bde8dc52682c7260f49c6ffcd50
+          repository: 4inluv/sing-box
+          ref: testing
           path: sing-box
 
       - name: Setup Go
@@ -85,15 +88,19 @@ jobs:
 
       - name: Assemble APK (other flavor, release)
         working-directory: sing-box-for-android
-        run: ./gradlew :app:assembleOtherRelease --stacktrace 2>&1 | tee ../gradle-assemble.log
+        run: |
+          set -o pipefail
+          ./gradlew :app:assembleOtherRelease --stacktrace 2>&1 | tee ../gradle-assemble.log
 
-      - name: Upload gradle log on failure
-        if: failure()
-        uses: actions/upload-artifact@v4
-        with:
-          name: gradle-assemble-log
-          path: gradle-assemble.log
-          if-no-files-found: warn
+      - name: Publish gradle log excerpt to summary
+        if: always()
+        run: |
+          {
+            echo '## gradle assemble log (tail)'
+            echo '```'
+            tail -n 120 ../gradle-assemble.log | sed -e 's/`/\\`/g' || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Rename APKs to SFA
         working-directory: sing-box-for-android
