@@ -12,8 +12,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     permissions:
-      contents: read
-      issues: write
+      contents: write
     steps:
       - name: Checkout SFA (this repo)
         uses: actions/checkout@v4
@@ -95,21 +94,18 @@ jobs:
           set -o pipefail
           ./gradlew :app:assembleOtherRelease --stacktrace 2>&1 | tee ../gradle-assemble.log
 
-      - name: Publish gradle log excerpt to summary
+      - name: Publish gradle log to ci-logs branch
         if: always()
-        env:
-          GH_TOKEN: ${{ github.token }}
+        working-directory: sing-box-for-android
         run: |
-          {
-            echo '## gradle assemble log (tail)'
-            echo '```'
-            tail -n 150 ../gradle-assemble.log || true
-            echo '```'
-          } > /tmp/log-issue.md
-          cat /tmp/log-issue.md >> "$GITHUB_STEP_SUMMARY"
-          gh issue create --repo "$GITHUB_REPOSITORY" \
-            --title "gradle assemble log — run $GITHUB_RUN_NUMBER ($GITHUB_SHA)" \
-            --body-file /tmp/log-issue.md || true
+          set -x
+          cp ../gradle-assemble.log /tmp/gradle-assemble.log
+          git checkout --orphan "ci-logs-run-$GITHUB_RUN_NUMBER"
+          git rm -rf . > /dev/null 2>&1 || true
+          cp /tmp/gradle-assemble.log .
+          git add gradle-assemble.log
+          git -c user.email=ci@localhost -c user.name=ci commit -q -m "gradle assemble log — run $GITHUB_RUN_NUMBER"
+          git push origin "HEAD:refs/heads/ci-logs/run-$GITHUB_RUN_NUMBER"
 
       - name: Rename APKs to SFA
         working-directory: sing-box-for-android
