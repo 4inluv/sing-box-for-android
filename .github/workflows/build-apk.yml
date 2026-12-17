@@ -85,7 +85,15 @@ jobs:
 
       - name: Assemble APK (other flavor, release)
         working-directory: sing-box-for-android
-        run: ./gradlew :app:assembleOtherRelease --stacktrace
+        run: ./gradlew :app:assembleOtherRelease --stacktrace 2>&1 | tee ../gradle-assemble.log
+
+      - name: Upload gradle log on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gradle-assemble-log
+          path: gradle-assemble.log
+          if-no-files-found: warn
 
       - name: Rename APKs to SFA
         working-directory: sing-box-for-android
