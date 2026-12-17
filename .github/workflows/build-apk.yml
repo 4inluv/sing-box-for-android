@@ -103,22 +103,6 @@ jobs:
           set -o pipefail
           ./gradlew :app:assembleOtherRelease --stacktrace 2>&1 | tee ../gradle-assemble.log
 
-      - name: Publish gradle log to ci-logs branch
-        if: always()
-        working-directory: sing-box-for-android
-        run: |
-          set -x
-          mkdir -p /tmp/cilogs
-          cp ../gradle-assemble.log /tmp/cilogs/ 2>/dev/null || true
-          cp ../libbox-build.log /tmp/cilogs/ 2>/dev/null || true
-          ls -la /tmp/cilogs/
-          git checkout --orphan "ci-logs-run-$GITHUB_RUN_NUMBER"
-          git rm -rf . > /dev/null 2>&1 || true
-          cp -r /tmp/cilogs/. . 2>/dev/null || true
-          git add -A
-          git -c user.email=ci@localhost -c user.name=ci commit -q -m "CI logs — run $GITHUB_RUN_NUMBER" || true
-          git push origin "HEAD:refs/heads/ci-logs/run-$GITHUB_RUN_NUMBER"
-
       - name: Rename APKs to SFA
         working-directory: sing-box-for-android
         run: |
@@ -142,3 +126,20 @@ jobs:
           name: SFA
           path: sing-box-for-android/dist/*.apk
           if-no-files-found: error
+
+      - name: Publish gradle log to ci-logs branch
+        if: always()
+        continue-on-error: true
+        working-directory: sing-box-for-android
+        run: |
+          set -x
+          mkdir -p /tmp/cilogs
+          cp ../gradle-assemble.log /tmp/cilogs/ 2>/dev/null || true
+          cp ../libbox-build.log /tmp/cilogs/ 2>/dev/null || true
+          ls -la /tmp/cilogs/
+          git checkout --orphan "ci-logs-run-$GITHUB_RUN_NUMBER"
+          git rm -rf . > /dev/null 2>&1 || true
+          cp -r /tmp/cilogs/. . 2>/dev/null || true
+          git add gradle-assemble.log libbox-build.log 2>/dev/null || true
+          git -c user.email=ci@localhost -c user.name=ci commit -q -m "CI logs — run $GITHUB_RUN_NUMBER" || true
+          git push origin "HEAD:refs/heads/ci-logs/run-$GITHUB_RUN_NUMBER" || true
