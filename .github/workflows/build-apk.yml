@@ -17,16 +17,13 @@ jobs:
         with:
           path: sing-box-for-android
 
-      # Core comes from the 4inluv/sing-box fork's testing branch:
-      # upstream SagerNet testing pinned at 36e3f16f (2026-12-12,
-      # last pre-sing-ffi core with cmd/internal/build_libbox,
-      # matching this app version) + the custom lantls outbound
-      # under protocol/lantls.
+      # CONTROL RUN (temporary): upstream core without lantls, to
+      # isolate the assemble-APK failure seen in runs #25-#28.
       - name: Checkout sing-box core
         uses: actions/checkout@v4
         with:
-          repository: 4inluv/sing-box
-          ref: testing
+          repository: SagerNet/sing-box
+          ref: 36e3f16fb60d9bde8dc52682c7260f49c6ffcd50
           path: sing-box
 
       - name: Setup Go
