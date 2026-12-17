@@ -11,8 +11,6 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
       - name: Checkout SFA (this repo)
         uses: actions/checkout@v4
@@ -64,15 +62,8 @@ jobs:
 
       - name: Build libbox.aar
         working-directory: sing-box
-        env:
-          # Limit compile parallelism: the full-tag libbox build
-          # (tailscale included) can OOM the runner's compiler
-          # during the armeabi-v7a pass at default parallelism.
-          GOFLAGS: -p=2
-          GOMAXPROCS: "2"
         run: |
-          set -o pipefail
-          go run ./cmd/internal/build_libbox -target android 2>&1 | tee ../libbox-build.log
+          go run ./cmd/internal/build_libbox -target android
           mkdir -p ../sing-box-for-android/app/libs
           cp -f libbox.aar ../sing-box-for-android/app/libs/ 2>/dev/null || true
           cp -f libbox-legacy.aar ../sing-box-for-android/app/libs/ 2>/dev/null || true
@@ -99,9 +90,7 @@ jobs:
 
       - name: Assemble APK (other flavor, release)
         working-directory: sing-box-for-android
-        run: |
-          set -o pipefail
-          ./gradlew :app:assembleOtherRelease --stacktrace 2>&1 | tee ../gradle-assemble.log
+        run: ./gradlew :app:assembleOtherRelease --stacktrace
 
       - name: Rename APKs to SFA
         working-directory: sing-box-for-android
@@ -126,20 +115,3 @@ jobs:
           name: SFA
           path: sing-box-for-android/dist/*.apk
           if-no-files-found: error
-
-      - name: Publish gradle log to ci-logs branch
-        if: always()
-        continue-on-error: true
-        working-directory: sing-box-for-android
-        run: |
-          set -x
-          mkdir -p /tmp/cilogs
-          cp ../gradle-assemble.log /tmp/cilogs/ 2>/dev/null || true
-          cp ../libbox-build.log /tmp/cilogs/ 2>/dev/null || true
-          ls -la /tmp/cilogs/
-          git checkout --orphan "ci-logs-run-$GITHUB_RUN_NUMBER"
-          git rm -rf . > /dev/null 2>&1 || true
-          cp -r /tmp/cilogs/. . 2>/dev/null || true
-          git add gradle-assemble.log libbox-build.log 2>/dev/null || true
-          git -c user.email=ci@localhost -c user.name=ci commit -q -m "CI logs — run $GITHUB_RUN_NUMBER" || true
-          git push origin "HEAD:refs/heads/ci-logs/run-$GITHUB_RUN_NUMBER" || true
