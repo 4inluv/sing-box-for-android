@@ -24,7 +24,8 @@ jobs:
       # last pre-sing-ffi core with cmd/internal/build_libbox and
       # the libbox auto-redirect APIs this app version uses) + the
       # custom lantls outbound under protocol/lantls (go.mod tidied
-      # for the libbox tag set; sing-tun MVS bump included).
+      # for the libbox tag set; openconnect BrowserRequest mapping
+      # ported to the pinned sing-openconnect API).
       - name: Checkout sing-box core
         uses: actions/checkout@v4
         with:
