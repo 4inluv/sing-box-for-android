@@ -94,13 +94,19 @@ jobs:
 
       - name: Publish gradle log excerpt to summary
         if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           {
             echo '## gradle assemble log (tail)'
             echo '```'
-            tail -n 120 ../gradle-assemble.log | sed -e 's/`/\\`/g' || true
+            tail -n 150 ../gradle-assemble.log || true
             echo '```'
-          } >> "$GITHUB_STEP_SUMMARY"
+          } > /tmp/log-issue.md
+          cat /tmp/log-issue.md >> "$GITHUB_STEP_SUMMARY"
+          gh issue create --repo "$GITHUB_REPOSITORY" \
+            --title "gradle assemble log — run $GITHUB_RUN_NUMBER ($GITHUB_SHA)" \
+            --body-file /tmp/log-issue.md || true
 
       - name: Rename APKs to SFA
         working-directory: sing-box-for-android
