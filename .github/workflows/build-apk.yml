@@ -17,13 +17,14 @@ jobs:
         with:
           path: sing-box-for-android
 
-      # Core comes from the 4inluv/sing-box fork (dev-next), which
-      # carries the custom lantls outbound under protocol/lantls.
+      # Core comes from the 4inluv/sing-box fork's testing branch
+      # (upstream SagerNet testing + the custom lantls outbound
+      # under protocol/lantls).
       - name: Checkout sing-box core
         uses: actions/checkout@v4
         with:
           repository: 4inluv/sing-box
-          ref: dev-next
+          ref: testing
           path: sing-box
 
       - name: Setup Go
