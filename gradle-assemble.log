@@ -1,0 +1,378 @@
+Fetching distribution.
+Downloading https://services.gradle.org/distributions/gradle-9.7.0-bin.zip
+..............10%..............20%..............30%...............40%..............50%...............60%..............70%..............80%...............90%..............100%
+
+Welcome to Gradle 9.7.0!
+
+Here are the highlights of this release:
+ - Isolated Projects graduates to incubating
+ - Broader Configuration Cache compatibility
+ - More source locations in problem reports
+
+For more details see https://docs.gradle.org/9.7.0/release-notes.html
+
+Starting a Gradle Daemon (subsequent builds will be faster)
+
+> Configure project :app
+WARNING: The option setting 'android.builtInKotlin=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+Add android.sync.suppressAgpWarnings=UNSUPPORTED_PROJECT_OPTION_USE to the gradle.properties file to suppress this warning.
+WARNING: The option setting 'android.newDsl=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+Add android.sync.suppressAgpWarnings=UNSUPPORTED_PROJECT_OPTION_USE to the gradle.properties file to suppress this warning.
+WARNING: API 'applicationVariants' is obsolete and has been replaced with 'AndroidComponentsExtension'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+The legacy variant API is disabled by default in AGP 9.0, but can be re-enabled by adding 
+    android.newDsl=false
+to this project's gradle.properties file.
+For more information, see http://developer.android.com/build/r/new-dsl.
+
+To determine what is calling applicationVariants, use -Pandroid.debug.obsoleteApi=true on the command line to display more information.
+Add android.sync.suppressAgpWarnings=DEPRECATED_DSL to the gradle.properties file to suppress this warning.
+WARNING: API 'testVariants' is obsolete and has been replaced with 'AndroidComponentsExtension'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+The legacy variant API is disabled by default in AGP 9.0, but can be re-enabled by adding 
+    android.newDsl=false
+to this project's gradle.properties file.
+For more information, see http://developer.android.com/build/r/new-dsl.
+
+To determine what is calling testVariants, use -Pandroid.debug.obsoleteApi=true on the command line to display more information.
+Add android.sync.suppressAgpWarnings=DEPRECATED_DSL to the gradle.properties file to suppress this warning.
+WARNING: API 'unitTestVariants' is obsolete and has been replaced with 'AndroidComponentsExtension'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+The legacy variant API is disabled by default in AGP 9.0, but can be re-enabled by adding 
+    android.newDsl=false
+to this project's gradle.properties file.
+For more information, see http://developer.android.com/build/r/new-dsl.
+
+To determine what is calling unitTestVariants, use -Pandroid.debug.obsoleteApi=true on the command line to display more information.
+Add android.sync.suppressAgpWarnings=DEPRECATED_DSL to the gradle.properties file to suppress this warning.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/build.gradle.kts:60:1: 'fun Project.android(configure: Action<BaseAppModuleExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.ApplicationExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/build.gradle.kts:81:9: 'val resourceConfigurations: MutableSet<String>' is deprecated. Support for resource configurations will be removed. For language resource configurations in applications, use androidResources.localeFilters.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':app' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :libxposed-api
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/third_party/libxposed-api/build.gradle.kts:5:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/third_party/libxposed-api/build.gradle.kts:14:9: 'var androidResources: Boolean?' is deprecated. Use android.androidResources.enable = true/false instead to enable or disable android resource processing. This API will be removed in AGP 10.0.
+
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preOtherReleaseBuild UP-TO-DATE
+> Task :app:mergeOtherReleaseJniLibFolders
+> Task :app:mergeOtherReleaseArtProfile
+> Task :app:buildKotlinToolingMetadata
+> Task :app:mergeOtherReleaseNativeLibs
+> Task :app:expandOtherReleaseL8ArtProfileWildcards
+> Task :app:stripOtherReleaseDebugSymbols
+> Task :app:checkOtherReleaseDuplicateClasses
+> Task :app:extractOtherReleaseNativeSymbolTables
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:dataBindingMergeDependencyArtifactsOtherRelease
+> Task :app:extractOtherReleaseSupportedLocales
+> Task :app:mapOtherReleaseSourceSetPaths
+> Task :app:generateOtherReleaseResources
+> Task :app:processOtherReleaseNavigationResources
+> Task :app:generateOtherReleaseBuildConfig
+> Task :libxposed-api:preBuild UP-TO-DATE
+> Task :libxposed-api:preReleaseBuild UP-TO-DATE
+> Task :libxposed-api:javaPreCompileRelease
+> Task :app:generateOtherReleaseLocaleConfig
+> Task :app:compileOtherReleaseAidl
+> Task :libxposed-api:compileReleaseJavaWithJavac
+> Task :app:packageOtherReleaseResources
+> Task :app:parseOtherReleaseLocalResources
+> Task :app:generateOtherReleaseRFile
+> Task :libxposed-api:bundleLibCompileToJarRelease
+> Task :app:mergeOtherReleaseResources
+> Task :app:javaPreCompileOtherRelease
+> Task :app:dataBindingGenBaseClassesOtherRelease
+> Task :app:mergeOtherReleaseNativeDebugMetadata
+> Task :app:compileOtherReleaseNavigationResources
+> Task :app:createOtherReleaseCompatibleScreenManifests
+> Task :app:checkOtherReleaseAarMetadata
+> Task :app:extractDeepLinksOtherRelease
+> Task :app:processOtherReleaseMainManifest
+> Task :app:processOtherReleaseManifest
+> Task :app:extractProguardFiles
+> Task :app:mergeOtherReleaseStartupProfile
+> Task :app:generateOtherReleaseAssets UP-TO-DATE
+> Task :app:mergeOtherReleaseAssets
+> Task :app:processOtherReleaseManifestForPackage
+> Task :app:compressOtherReleaseAssets
+> Task :libxposed-api:bundleLibRuntimeToJarRelease
+> Task :libxposed-api:processReleaseJavaRes NO-SOURCE
+> Task :libxposed-api:createFullJarRelease
+> Task :libxposed-api:extractProguardFiles
+> Task :libxposed-api:prepareLintJarForPublish
+> Task :libxposed-api:processReleaseManifest
+> Task :libxposed-api:checkReleaseAarMetadata
+> Task :libxposed-api:generateReleaseLintModel
+> Task :app:processOtherReleaseResources
+> Task :libxposed-api:extractReleaseAnnotations
+> Task :libxposed-api:generateReleaseEmptyResourceFiles
+> Task :libxposed-api:generateReleaseAssets UP-TO-DATE
+> Task :libxposed-api:mergeReleaseAssets
+> Task :libxposed-api:mergeReleaseGeneratedProguardFiles
+> Task :libxposed-api:mergeReleaseConsumerProguardFiles
+> Task :libxposed-api:prepareReleaseArtProfile
+> Task :libxposed-api:writeReleaseAarMetadata
+> Task :libxposed-api:writeReleaseLintModelMetadata
+> Task :libxposed-api:mergeReleaseJavaResource
+> Task :libxposed-api:generateReleaseLintVitalModel
+> Task :libxposed-api:syncReleaseLibJars
+> Task :libxposed-api:bundleReleaseLocalLintAar
+> Task :app:validateSigningOtherRelease
+> Task :app:writeOtherReleaseAppMetadata
+> Task :app:writeOtherReleaseSigningConfigVersions
+> Task :app:optimizeOtherReleaseResources
+> Task :app:kspOtherReleaseKotlin
+> Task :libxposed-api:lintVitalAnalyzeRelease
+> Task :app:compileOtherReleaseKotlin
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/bg/BoxService.kt:429:9 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/bg/BoxService.kt:444:9 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/bg/LocalResolver.kt:57:29 'static fun getInstance(): DnsResolver' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/bg/LocalResolver.kt:112:37 'static fun getInstance(): DnsResolver' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/bg/LocalResolver.kt:122:37 'static fun getInstance(): DnsResolver' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/bg/PlatformInterfaceWrapper.kt:102:49 'val allNetworks: Array<(out) Network!>' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/bg/RootServer.kt:515:27 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'Any?'.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/base/SelectableMessageDialog.kt:23:21 'val LocalClipboardManager: ProvidableCompositionLocal<ClipboardManager>' is deprecated. Use LocalClipboard instead which supports suspend functions.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/component/UpdateDialog.kt:32:62 'fun Emoji.Companion.all(): List<Emoji>' is deprecated. Renamed list.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/component/qr/QRScanSheet.kt:67:26 'val LocalLifecycleOwner: ProvidableCompositionLocal<LifecycleOwner>' is deprecated. Moved to lifecycle-runtime-compose library in androidx.lifecycle.compose package.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/privilegesettings/PrivilegeSettingsManageScreen.kt:609:49 'val Icons.Filled.Sort: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Sort.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/privilegesettings/PrivilegeSettingsManageScreen.kt:625:53 'val Icons.Filled.Sort: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Sort.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/privilegesettings/PrivilegeSettingsManageScreen.kt:641:53 'val Icons.Filled.Sort: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Sort.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/privilegesettings/PrivilegeSettingsManageScreen.kt:657:53 'val Icons.Filled.Sort: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Sort.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/privilegesettings/PrivilegeSettingsManageScreen.kt:673:53 'val Icons.Filled.Sort: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Sort.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/privilegesettings/PrivilegeSettingsManageScreen.kt:689:53 'val Icons.Filled.Sort: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Sort.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/privilegesettings/PrivilegeSettingsManageScreen.kt:706:53 'val Icons.Filled.Sort: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Sort.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/profileoverride/PerAppProxyScreen.kt:800:53 'val Icons.Filled.Sort: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Sort.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/profileoverride/PerAppProxyScreen.kt:1198:53 'val Icons.Filled.ManageSearch: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ManageSearch.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/profileoverride/PerAppProxyScreen.kt:1225:57 'val Icons.Filled.ManageSearch: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ManageSearch.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/qrscan/QRCodeSmartCrop.kt:208:49 Unnecessary non-null assertion (!!) on a non-null receiver of type 'QRCodeSmartCrop.CropComponent'.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/settings/ProfileOverrideScreen.kt:147:26 'val LocalLifecycleOwner: ProvidableCompositionLocal<LifecycleOwner>' is deprecated. Moved to lifecycle-runtime-compose library in androidx.lifecycle.compose package.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/settings/ServiceSettingsScreen.kt:251:21 'fun ClickableText(text: AnnotatedString, modifier: Modifier = ..., style: TextStyle = ..., softWrap: Boolean = ..., overflow: TextOverflow = ..., maxLines: Int = ..., onTextLayout: (TextLayoutResult) -> Unit = ..., onClick: (Int) -> Unit): Unit' is deprecated. Use Text or BasicText and pass an AnnotatedString that contains a LinkAnnotation. Check LinkAnnotation's documentation for more details and samples.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/NetworkQualityScreen.kt:320:68 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/NetworkQualityScreen.kt:321:64 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/NetworkQualityScreen.kt:326:70 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/NetworkQualityScreen.kt:348:82 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/NetworkQualityViewModel.kt:174:52 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/NetworkQualityViewModel.kt:175:68 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/NetworkQualityViewModel.kt:178:64 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/NetworkQualityViewModel.kt:179:60 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/NetworkQualityViewModel.kt:180:90 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/NetworkQualityViewModel.kt:181:86 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/NetworkQualityViewModel.kt:182:80 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/NetworkQualityViewModel.kt:183:76 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/NetworkQualityViewModel.kt:195:68 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/NetworkQualityViewModel.kt:196:66 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/NetworkQualityViewModel.kt:199:62 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/NetworkQualityViewModel.kt:200:58 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/NetworkQualityViewModel.kt:201:88 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/NetworkQualityViewModel.kt:202:84 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/NetworkQualityViewModel.kt:203:78 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/NetworkQualityViewModel.kt:204:74 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/STUNTestScreen.kt:232:75 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/STUNTestScreen.kt:241:75 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/STUNTestScreen.kt:244:61 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/STUNTestScreen.kt:261:82 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/STUNTestScreen.kt:271:84 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/STUNTestScreen.kt:284:42 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/STUNTestScreen.kt:285:39 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/STUNTestScreen.kt:286:46 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/STUNTestScreen.kt:292:44 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/STUNTestScreen.kt:293:41 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/STUNTestScreen.kt:294:48 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/STUNTestViewModel.kt:113:52 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/STUNTestViewModel.kt:115:60 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/STUNTestViewModel.kt:116:62 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/STUNTestViewModel.kt:117:66 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/STUNTestViewModel.kt:129:58 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/STUNTestViewModel.kt:132:58 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/STUNTestViewModel.kt:133:60 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/STUNTestViewModel.kt:134:64 Redundant call of conversion method.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/TailscalePeerScreen.kt:201:49 Unnecessary safe call on a non-null receiver of type 'TailscaleEndpointData'.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/screen/tools/TailscalePeerScreen.kt:201:88 Unnecessary safe call on a non-null receiver of type 'TailscaleEndpointData'.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/AnsiColorUtils.kt:45:46 Unnecessary non-null assertion (!!) on a non-null receiver of type 'SpanStyle'.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/AnsiColorUtils.kt:52:46 Unnecessary non-null assertion (!!) on a non-null receiver of type 'SpanStyle'.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/AnsiColorUtils.kt:63:38 Unnecessary non-null assertion (!!) on a non-null receiver of type 'SpanStyle'.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/MaterialIconsLibrary.kt:157:57 'val Icons.Filled.Message: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Message.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/MaterialIconsLibrary.kt:158:54 'val Icons.Filled.Chat: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Chat.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/MaterialIconsLibrary.kt:161:57 'val Icons.Filled.Comment: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Comment.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/MaterialIconsLibrary.kt:170:62 'val Icons.Filled.Announcement: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Announcement.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/MaterialIconsLibrary.kt:235:54 'val Icons.Filled.Help: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Help.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/MaterialIconsLibrary.kt:236:61 'val Icons.Filled.HelpCenter: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.HelpCenter.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/MaterialIconsLibrary.kt:271:59 'val Icons.Filled.StarHalf: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.StarHalf.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/MaterialIconsLibrary.kt:314:65 'val Icons.Filled.DirectionsBike: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.DirectionsBike.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/MaterialIconsLibrary.kt:318:65 'val Icons.Filled.DirectionsWalk: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.DirectionsWalk.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/MaterialIconsLibrary.kt:319:64 'val Icons.Filled.DirectionsRun: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.DirectionsRun.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/MaterialIconsLibrary.kt:353:62 'val Icons.Filled.ReceiptLong: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ReceiptLong.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/AVIcons.kt:182:60 'val Icons.Filled.BrandingWatermark: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.BrandingWatermark.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/AVIcons.kt:214:55 'val Icons.Filled.LibraryBooks: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.LibraryBooks.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/AVIcons.kt:223:59 'val Icons.Filled.MissedVideoCall: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.MissedVideoCall.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/AVIcons.kt:244:54 'val Icons.Filled.PlaylistAdd: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.PlaylistAdd.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/AVIcons.kt:245:60 'val Icons.Filled.PlaylistAddCheck: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.PlaylistAddCheck.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/AVIcons.kt:252:55 'val Icons.Filled.PlaylistPlay: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.PlaylistPlay.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/AVIcons.kt:281:59 'val Icons.Filled.StopScreenShare: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.StopScreenShare.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/ActionIcons.kt:481:52 'val Icons.Filled.Accessible: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Accessible.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/ActionIcons.kt:482:60 'val Icons.Filled.AccessibleForward: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.AccessibleForward.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/ActionIcons.kt:519:52 'val Icons.Filled.Assignment: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Assignment.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/ActionIcons.kt:566:60 'val Icons.Filled.ChromeReaderMode: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ChromeReaderMode.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/ActionIcons.kt:578:56 'val Icons.Filled.CompareArrows: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.CompareArrows.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/ActionIcons.kt:581:57 'val Icons.Filled.ContactSupport: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ContactSupport.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/ActionIcons.kt:726:55 'val Icons.Filled.ManageSearch: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ManageSearch.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/ActionIcons.kt:745:53 'val Icons.Filled.OpenInNew: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.OpenInNew.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/ActionIcons.kt:812:46 'val Icons.Filled.Rule: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Rule.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/ActionIcons.kt:820:55 'val Icons.Filled.ScheduleSend: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ScheduleSend.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/ActionIcons.kt:823:49 'val Icons.Filled.Segment: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Segment.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/ActionIcons.kt:825:58 'val Icons.Filled.SendAndArchive: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.SendAndArchive.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/ActionIcons.kt:859:55 'val Icons.Filled.SpeakerNotes: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.SpeakerNotes.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/ActionIcons.kt:864:55 'val Icons.Filled.StickyNote2: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.StickyNote2.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/ActionIcons.kt:979:49 'val Icons.Filled.Wysiwyg: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Wysiwyg.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/CommunicationIcons.kt:117:51 'val Icons.Filled.CallMade: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.CallMade.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/CommunicationIcons.kt:118:52 'val Icons.Filled.CallMerge: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.CallMerge.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/CommunicationIcons.kt:119:53 'val Icons.Filled.CallMissed: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.CallMissed.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/CommunicationIcons.kt:120:62 'val Icons.Filled.CallMissedOutgoing: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.CallMissedOutgoing.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/CommunicationIcons.kt:121:55 'val Icons.Filled.CallReceived: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.CallReceived.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/CommunicationIcons.kt:122:52 'val Icons.Filled.CallSplit: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.CallSplit.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/CommunicationIcons.kt:130:49 'val Icons.Filled.Comment: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Comment.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/CommunicationIcons.kt:148:58 'val Icons.Filled.ForwardToInbox: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ForwardToInbox.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/CommunicationIcons.kt:172:61 'val Icons.Filled.MobileScreenShare: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.MobileScreenShare.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/CommunicationIcons.kt:195:45 'val Icons.Filled.Rtt: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Rtt.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/CommunicationIcons.kt:196:54 'val Icons.Filled.ScreenShare: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ScreenShare.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/CommunicationIcons.kt:210:59 'val Icons.Filled.StopScreenShare: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.StopScreenShare.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/ContentIcons.kt:140:49 'val Icons.Filled.Forward: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Forward.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/ContentIcons.kt:162:47 'val Icons.Filled.Reply: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Reply.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/ContentIcons.kt:163:51 'val Icons.Filled.ReplyAll: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ReplyAll.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/DeviceIcons.kt:218:60 'val Icons.Filled.AddToHomeScreen: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.AddToHomeScreen.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/DeviceIcons.kt:220:57 'val Icons.Filled.AirplaneTicket: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.AirplaneTicket.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/DeviceIcons.kt:240:57 'val Icons.Filled.BatteryUnknown: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.BatteryUnknown.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/DeviceIcons.kt:247:61 'val Icons.Filled.BluetoothSearching: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.BluetoothSearching.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/DeviceIcons.kt:272:45 'val Icons.Filled.Dvr: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Dvr.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/DeviceIcons.kt:359:56 'val Icons.Filled.SendToMobile: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.SendToMobile.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/DeviceIcons.kt:363:50 'val Icons.Filled.Shortcut: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Shortcut.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/EditorIcons.kt:139:63 'val Icons.Filled.AlignHorizontalLeft: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.AlignHorizontalLeft.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/EditorIcons.kt:140:64 'val Icons.Filled.AlignHorizontalRight: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.AlignHorizontalRight.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/EditorIcons.kt:173:59 'val Icons.Filled.FormatAlignLeft: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.FormatAlignLeft.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/EditorIcons.kt:174:60 'val Icons.Filled.FormatAlignRight: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.FormatAlignRight.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/EditorIcons.kt:180:64 'val Icons.Filled.FormatIndentDecrease: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.FormatIndentDecrease.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/EditorIcons.kt:181:64 'val Icons.Filled.FormatIndentIncrease: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.FormatIndentIncrease.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/EditorIcons.kt:196:70 'val Icons.Filled.FormatTextdirectionLToR: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.FormatTextdirectionLToR.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/EditorIcons.kt:197:70 'val Icons.Filled.FormatTextdirectionRToL: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.FormatTextdirectionRToL.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/EditorIcons.kt:215:56 'val Icons.Filled.InsertComment: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.InsertComment.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/EditorIcons.kt:226:52 'val Icons.Filled.MergeType: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.MergeType.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/EditorIcons.kt:236:57 'val Icons.Filled.MultilineChart: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.MultilineChart.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/FileIcons.kt:79:57 'val Icons.Filled.DriveFileMove: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.DriveFileMove.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/FileIcons.kt:106:54 'val Icons.Filled.TextSnippet: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.TextSnippet.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/HardwareIcons.kt:124:61 'val Icons.Filled.KeyboardArrowLeft: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.KeyboardArrowLeft.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/HardwareIcons.kt:125:62 'val Icons.Filled.KeyboardArrowRight: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.KeyboardArrowRight.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/HardwareIcons.kt:127:60 'val Icons.Filled.KeyboardBackspace: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.KeyboardBackspace.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/HardwareIcons.kt:149:57 'val Icons.Filled.KeyboardReturn: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.KeyboardReturn.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/HardwareIcons.kt:150:54 'val Icons.Filled.KeyboardTab: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.KeyboardTab.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/ImageIcons.kt:428:57 'val Icons.Filled.NavigateBefore: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.NavigateBefore.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/ImageIcons.kt:429:55 'val Icons.Filled.NavigateNext: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.NavigateNext.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/MapsIcons.kt:235:51 'val Icons.Filled.AltRoute: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.AltRoute.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/MapsIcons.kt:262:57 'val Icons.Filled.DirectionsBike: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.DirectionsBike.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/MapsIcons.kt:275:56 'val Icons.Filled.DirectionsRun: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.DirectionsRun.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/MapsIcons.kt:288:57 'val Icons.Filled.DirectionsWalk: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.DirectionsWalk.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/MapsIcons.kt:395:61 'val Icons.Filled.NotListedLocation: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.NotListedLocation.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/NavigationIcons.kt:81:52 'val Icons.Filled.ArrowLeft: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowLeft.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/NavigationIcons.kt:82:53 'val Icons.Filled.ArrowRight: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowRight.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/NavigationIcons.kt:85:61 'val Icons.Filled.AssistantDirection: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.AssistantDirection.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/NavigationIcons.kt:102:51 'val Icons.Filled.LastPage: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.LastPage.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/NavigationIcons.kt:113:55 'val Icons.Filled.OfflineShare: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.OfflineShare.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/NotificationIcons.kt:133:52 'val Icons.Filled.EventNote: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.EventNote.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/NotificationIcons.kt:138:46 'val Icons.Filled.More: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.More.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/NotificationIcons.kt:154:56 'val Icons.Filled.PhoneCallback: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.PhoneCallback.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/NotificationIcons.kt:155:57 'val Icons.Filled.PhoneForwarded: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.PhoneForwarded.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/NotificationIcons.kt:158:54 'val Icons.Filled.PhoneMissed: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.PhoneMissed.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/SocialIcons.kt:260:58 'val Icons.Filled.FollowTheSigns: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.FollowTheSigns.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/compose/util/icons/ToggleIcons.kt:38:51 'val Icons.Filled.StarHalf: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.StarHalf.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/database/ProfileDatabase.kt:21:38 The corresponding parameter in the supertype 'Migration' is named 'db'. This may cause problems when calling this function with named arguments.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/database/ProfileDatabase.kt:29:38 The corresponding parameter in the supertype 'Migration' is named 'db'. This may cause problems when calling this function with named arguments.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/database/ProfileManager.kt:33:14 'fun fallbackToDestructiveMigrationOnDowngrade(): RoomDatabase.Builder<ProfileDatabase>' is deprecated. Replace by overloaded version with parameter to indicate if all tables should be dropped or not.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/database/Settings.kt:34:11 'fun fallbackToDestructiveMigration(): RoomDatabase.Builder<KeyValueDatabase>' is deprecated. Replace by overloaded version with parameter to indicate if all tables should be dropped or not.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/utils/VpnDetectionTest.kt:30:29 'val activeNetworkInfo: NetworkInfo?' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/utils/VpnDetectionTest.kt:31:25 'val type: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/utils/VpnDetectionTest.kt:31:53 'static field TYPE_VPN: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/utils/VpnDetectionTest.kt:36:26 'fun getNetworkInfo(p0: Int): NetworkInfo?' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/utils/VpnDetectionTest.kt:36:61 'static field TYPE_VPN: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/utils/VpnDetectionTest.kt:37:40 'val isConnected: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/utils/VpnDetectionTest.kt:47:51 'static field TYPE_VPN: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/utils/VpnDetectionTest.kt:54:27 'val allNetworks: Array<(out) Network!>' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/utils/VpnDetectionTest.kt:54:39 Elvis operator (?:) always returns the left operand of non-nullable type 'Array<(out) Network!>'.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/utils/VpnDetectionTest.kt:123:27 'val allNetworks: Array<(out) Network!>' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/utils/VpnDetectionTest.kt:123:39 Elvis operator (?:) always returns the left operand of non-nullable type 'Array<(out) Network!>'.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/PrivilegeChecker.kt:105:13 'when' expression over a subject of type 'Any?' is not exhaustive. Add a 'null' or 'else' branch.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/PrivilegeSettingsStore.kt:120:13 'when' expression over a subject of type 'Any?' is not exhaustive. Add a 'null' or 'else' branch.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/VpnAppStore.kt:74:17 'when' expression over a subject of type 'Any?' is not exhaustive. Add a 'null' or 'else' branch.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/VpnSanitizer.kt:147:34 'class NetworkInfo : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/VpnSanitizer.kt:147:48 'class NetworkInfo : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/VpnSanitizer.kt:150:20 'fun writeToParcel(p0: Parcel, p1: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/VpnSanitizer.kt:152:13 'class NetworkInfo : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/VpnSanitizer.kt:152:25 'static field CREATOR: Parcelable.Creator<NetworkInfo!>' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+CONNECTIVITY_ACTION.kt:18:13 'class NetworkInfo : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+CONNECTIVITY_ACTION.kt:22:50 'class NetworkInfo : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+CONNECTIVITY_ACTION.kt:23:30 'val type: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+CONNECTIVITY_ACTION.kt:23:58 'static field TYPE_VPN: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+CONNECTIVITY_ACTION.kt:29:99 'class NetworkInfo : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+PROXY_CHANGE_ACTION.kt:56:37 'fun sendStickyBroadcastAsUser(p0: Intent!, p1: UserHandle!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+PROXY_CHANGE_ACTION.kt:58:37 'fun sendStickyBroadcast(p0: Intent!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+getActiveNetworkInfo.kt:22:49 'class NetworkInfo : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+getActiveNetworkInfo.kt:23:30 'val type: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+getActiveNetworkInfo.kt:23:58 'static field TYPE_VPN: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+getActiveNetworkInfo.kt:41:49 'class NetworkInfo : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+getActiveNetworkInfo.kt:42:30 'val type: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+getActiveNetworkInfo.kt:42:58 'static field TYPE_VPN: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+getAllNetworkInfo.kt:23:56 'class NetworkInfo : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+getAllNetworkInfo.kt:24:54 'val type: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+getAllNetworkInfo.kt:24:82 'static field TYPE_VPN: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+getLinkProperties.kt:103:60 'static field TYPE_VPN: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+getNetworkForType.kt:21:53 'static field TYPE_VPN: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+getNetworkInfo.kt:24:53 'static field TYPE_VPN: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+getNetworkInfo.kt:42:49 'class NetworkInfo : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+getNetworkInfo.kt:43:30 'val type: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityManager+getNetworkInfo.kt:43:58 'static field TYPE_VPN: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityServiceHookHelper.kt:543:71 'class NetworkInfo : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityServiceHookHelper.kt:547:75 'class NetworkInfo : Any, Parcelable' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/app/src/main/java/io/nekohasekai/sfa/xposed/hooks/hidevpn/ConnectivityServiceHookHelper.kt:549:69 'class NetworkInfo : Any, Parcelable' is deprecated. Deprecated in Java.
+
+> Task :app:compileOtherReleaseJavaWithJavac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :app:mergeOtherReleaseGeneratedProguardFiles
+> Task :app:processOtherReleaseJavaRes
+> Task :app:expandOtherReleaseArtProfileWildcards
+> Task :app:mergeOtherReleaseJavaResource
+> Task :app:produceOtherReleaseComposeMapping
+> Task :app:generateOtherReleaseLintVitalReportModel
+> Task :app:reportOtherReleaseComposeMappingErrors
+> Task :app:minifyOtherReleaseWithR8
+> Task :app:lintVitalAnalyzeOtherRelease
+> Task :app:mergeOtherReleaseComposeMapping
+> Task :app:l8DexDesugarLibOtherRelease
+> Task :app:compileOtherReleaseArtProfile
+> Task :app:lintVitalReportOtherRelease
+> Task :app:lintVitalOtherRelease
+> Task :app:packageOtherRelease
+> Task :app:createOtherReleaseApkListingFileRedirect
+> Task :app:assembleOtherRelease
+
+[Incubating] Problems report is available at: file:///home/runner/work/sing-box-for-android/sing-box-for-android/sing-box-for-android/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 8m 15s
+81 actionable tasks: 81 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.7.0/userguide/configuration_cache_enabling.html
