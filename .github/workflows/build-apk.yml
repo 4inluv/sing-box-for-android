@@ -63,7 +63,8 @@ jobs:
       - name: Build libbox.aar
         working-directory: sing-box
         run: |
-          go run ./cmd/internal/build_libbox -target android
+          set -o pipefail
+          go run ./cmd/internal/build_libbox -target android 2>&1 | tee ../libbox-build.log
           mkdir -p ../sing-box-for-android/app/libs
           cp -f libbox.aar ../sing-box-for-android/app/libs/ 2>/dev/null || true
           cp -f libbox-legacy.aar ../sing-box-for-android/app/libs/ 2>/dev/null || true
@@ -99,12 +100,15 @@ jobs:
         working-directory: sing-box-for-android
         run: |
           set -x
-          cp ../gradle-assemble.log /tmp/gradle-assemble.log
+          mkdir -p /tmp/cilogs
+          cp ../gradle-assemble.log /tmp/cilogs/ 2>/dev/null || true
+          cp ../libbox-build.log /tmp/cilogs/ 2>/dev/null || true
+          ls -la /tmp/cilogs/
           git checkout --orphan "ci-logs-run-$GITHUB_RUN_NUMBER"
           git rm -rf . > /dev/null 2>&1 || true
-          cp /tmp/gradle-assemble.log .
-          git add gradle-assemble.log
-          git -c user.email=ci@localhost -c user.name=ci commit -q -m "gradle assemble log — run $GITHUB_RUN_NUMBER"
+          cp -r /tmp/cilogs/. . 2>/dev/null || true
+          git add -A
+          git -c user.email=ci@localhost -c user.name=ci commit -q -m "CI logs — run $GITHUB_RUN_NUMBER" || true
           git push origin "HEAD:refs/heads/ci-logs/run-$GITHUB_RUN_NUMBER"
 
       - name: Rename APKs to SFA
