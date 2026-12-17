@@ -20,8 +20,8 @@ jobs:
       - name: Checkout sing-box core
         uses: actions/checkout@v4
         with:
-          repository: SagerNet/sing-box
-          ref: testing
+          repository: 4inluv/sing-box
+          ref: dev-next
           path: sing-box
 
       - name: Setup Go
