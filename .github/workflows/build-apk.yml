@@ -25,7 +25,8 @@ jobs:
       # for the libbox tag set; openconnect BrowserRequest mapping
       # ported to the pinned sing-openconnect API). Core testing now
       # carries lantls v2 (credit flow control, sustained padding,
-      # deployment_id) — rebuild SFA against it.
+      # deployment_id) with flow-control window defaults raised to
+      # 2MiB/16MiB (a5d00b6e) — rebuild SFA against it.
       - name: Checkout sing-box core
         uses: actions/checkout@v4
         with:
