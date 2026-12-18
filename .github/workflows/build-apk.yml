@@ -23,7 +23,9 @@ jobs:
       # the libbox auto-redirect APIs this app version uses) + the
       # custom lantls outbound under protocol/lantls (go.mod tidied
       # for the libbox tag set; openconnect BrowserRequest mapping
-      # ported to the pinned sing-openconnect API).
+      # ported to the pinned sing-openconnect API). Core testing now
+      # carries lantls v2 (credit flow control, sustained padding,
+      # deployment_id) — rebuild SFA against it.
       - name: Checkout sing-box core
         uses: actions/checkout@v4
         with:
