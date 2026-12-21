@@ -533,8 +533,9 @@ interface PlatformInterfaceWrapper : PlatformInterface {
     ) : ShellSession {
         override fun masterFD(): Int = session.masterFD()
 
-        override fun stderrFD(): Int = session.stderrFD()
-
+        // Fork compat (2026-12-21): libbox ShellSession has no stderrFD yet
+        // (PTY sessions merge stderr into the master FD); upstream app dev
+        // already expects it. Drop this note when the core lands stderrFD.
         override fun resize(rows: Int, cols: Int) {
             session.resize(rows, cols)
         }
