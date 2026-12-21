@@ -1,20 +1,21 @@
 package io.nekohasekai.sfa.update
 
 import android.content.Context
-import io.nekohasekai.libbox.Libbox
 import io.nekohasekai.sfa.database.Settings
+import io.nekohasekai.libbox.checkFDroidUpdate as libboxCheckFDroidUpdate
 
 fun checkFDroidUpdate(context: Context): UpdateInfo? {
     val packageName = context.packageName
 
     @Suppress("DEPRECATION")
     val versionCode = context.packageManager.getPackageInfo(packageName, 0).versionCode
-    val result = Libbox.checkFDroidUpdate(
-        Settings.fdroidMirrorUrl,
+    val result = libboxCheckFDroidUpdate(
+        Settings.fdroidMirror.url,
         packageName,
         versionCode,
         context.cacheDir.absolutePath,
-    ) ?: return null
+    )
+    if (result.versionCode == 0) return null
     return UpdateInfo(
         versionCode = result.versionCode,
         versionName = result.versionName,

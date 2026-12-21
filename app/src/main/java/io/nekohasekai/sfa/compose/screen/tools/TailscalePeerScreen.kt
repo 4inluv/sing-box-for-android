@@ -74,7 +74,7 @@ import androidx.compose.ui.unit.dp
 import androidx.core.app.ActivityCompat
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavController
-import io.nekohasekai.libbox.Libbox
+import io.nekohasekai.libbox.formatFQDN
 import io.nekohasekai.sfa.R
 import io.nekohasekai.sfa.compose.LineChart
 import io.nekohasekai.sfa.compose.base.GlobalEventBus
@@ -119,27 +119,29 @@ fun TailscalePeerScreen(
                         peer?.displayName ?: "",
                         style = MaterialTheme.typography.titleMedium,
                     )
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(4.dp),
-                    ) {
-                        Box(
-                            modifier = Modifier
-                                .size(6.dp)
-                                .clip(CircleShape)
-                                .background(
-                                    if (peer?.online == true) Color(0xFF4CAF50) else Color.Gray,
-                                ),
-                        )
-                        Text(
-                            if (peer?.online == true) {
-                                stringResource(R.string.tailscale_connected)
-                            } else {
-                                stringResource(R.string.tailscale_not_connected)
-                            },
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        )
+                    if (!isSelf) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(4.dp),
+                        ) {
+                            Box(
+                                modifier = Modifier
+                                    .size(6.dp)
+                                    .clip(CircleShape)
+                                    .background(
+                                        if (peer?.online == true) Color(0xFF4CAF50) else Color.Gray,
+                                    ),
+                            )
+                            Text(
+                                if (peer?.online == true) {
+                                    stringResource(R.string.tailscale_connected)
+                                } else {
+                                    stringResource(R.string.tailscale_not_connected)
+                                },
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                        }
                     }
                 }
             },
@@ -287,7 +289,7 @@ fun TailscalePeerScreen(
             ) {
                 if (peer.dnsName.isNotEmpty()) {
                     AddressRow(
-                        address = Libbox.formatFQDN(peer.dnsName),
+                        address = formatFQDN(peer.dnsName),
                         label = stringResource(R.string.tailscale_magic_dns),
                         copied = copiedAddress,
                         onCopy = { copiedAddress = it },
