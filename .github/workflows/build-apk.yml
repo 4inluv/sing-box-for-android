@@ -18,15 +18,13 @@ jobs:
           path: sing-box-for-android
 
       # Core comes from the 4inluv/sing-box fork's testing branch:
-      # upstream SagerNet testing pinned at f9a807af (2026-12-13,
-      # last pre-sing-ffi core with cmd/internal/build_libbox and
-      # the libbox auto-redirect APIs this app version uses) + the
-      # custom lantls outbound under protocol/lantls (go.mod tidied
-      # for the libbox tag set; openconnect BrowserRequest mapping
-      # ported to the pinned sing-openconnect API). Core testing now
-      # carries lantls v2 (credit flow control, sustained padding,
-      # deployment_id) with flow-control window defaults raised to
-      # 2MiB/16MiB (a5d00b6e) — rebuild SFA against it.
+      # upstream SagerNet testing (as of 2026-12-21: cabe4b238 =
+      # v1.15.0-beta.4) + the custom lantls outbound series ported
+      # on top (protocol/lantls, HEAD 43559eecd). The core is kept
+      # current by PORTING the lantls commits onto new upstream
+      # bases, never by merging. libbox is built the new upstream
+      # way: make lib_android (go tool sing-ffi) — the old
+      # cmd/internal/build_libbox no longer exists upstream.
       - name: Checkout sing-box core
         uses: actions/checkout@v4
         with:
@@ -66,10 +64,7 @@ jobs:
       - name: Build libbox.aar
         working-directory: sing-box
         run: |
-          go run ./cmd/internal/build_libbox -target android
-          mkdir -p ../sing-box-for-android/app/libs
-          cp -f libbox.aar ../sing-box-for-android/app/libs/ 2>/dev/null || true
-          cp -f libbox-legacy.aar ../sing-box-for-android/app/libs/ 2>/dev/null || true
+          make lib_android
           ls -lh ../sing-box-for-android/app/libs/
 
       - name: Prepare signing (ephemeral if no secrets)
