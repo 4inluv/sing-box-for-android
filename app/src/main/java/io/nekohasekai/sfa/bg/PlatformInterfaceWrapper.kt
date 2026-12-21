@@ -559,8 +559,8 @@ interface PlatformInterfaceWrapper : PlatformInterface {
 
         override fun masterFD(): Int = masterPfd.fd
 
-        override fun stderrFD(): Int = stderrPfd?.fd ?: -1
-
+        // Fork compat (2026-12-21): no stderrFD override — libbox
+        // ShellSession has no such member yet; see note above.
         override fun resize(rows: Int, cols: Int) {
             rootSession.resize(rows, cols)
         }
