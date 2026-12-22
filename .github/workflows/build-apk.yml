@@ -17,19 +17,19 @@ jobs:
         with:
           path: sing-box-for-android
 
-      # Core comes from the 4inluv/sing-box fork's testing branch:
-      # upstream SagerNet testing (as of 2026-12-21: cabe4b238 =
-      # v1.15.0-beta.4) + the custom lantls outbound series ported
-      # on top (protocol/lantls, HEAD 43559eecd). The core is kept
-      # current by PORTING the lantls commits onto new upstream
-      # bases, never by merging. libbox is built the new upstream
-      # way: make lib_android (go tool sing-ffi) — the old
-      # cmd/internal/build_libbox no longer exists upstream.
+      # Core comes straight from upstream SagerNet/sing-box, pinned
+      # to commit b3997a0d — the exact upstream base this app code
+      # was built against (the v1.15.0-beta.4 TAG is older in libbox
+      # API terms and fails the app compile: Taildrop callback
+      # mismatch). No lantls in the core anymore (dropped
+      # 2026-12-22); the 4inluv/sing-box fork line is frozen.
+      # libbox is built the new upstream way: make lib_android
+      # (go tool sing-ffi).
       - name: Checkout sing-box core
         uses: actions/checkout@v4
         with:
           repository: SagerNet/sing-box
-          ref: v1.15.0-beta.4
+          ref: b3997a0d1db103ba89082aa955749fbd81c7bc0e
           path: sing-box
 
       - name: Setup Go
