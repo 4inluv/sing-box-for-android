@@ -21,8 +21,8 @@ jobs:
       # to commit b3997a0d — the exact upstream base this app code
       # was built against (the v1.15.0-beta.4 TAG is older in libbox
       # API terms and fails the app compile: Taildrop callback
-      # mismatch). No lantls in the core anymore (dropped
-      # 2026-12-22); the 4inluv/sing-box fork line is frozen.
+      # mismatch). The core is pure upstream now; the old fork
+      # core line is frozen and no longer used.
       # libbox is built the new upstream way: make lib_android
       # (go tool sing-ffi).
       - name: Checkout sing-box core
